@@ -1,0 +1,19 @@
+{
+  "name": "helmet-permitted-cross-domain-policies",
+  "version": "1.1.0",
+  "description": "Express and Node.js middleware SDK for the X-Permitted-Cross-Domain-Policies security header.",
+  "main": "index.js",
+  "files": [
+    "index.js",
+    "src"
+  ],
+  "scripts": {
+    "test": "node test.js"
+  },
+  "repository": "developwithsciencify/helmet-permitted-cross-domain-policies",
+  "dependencies": {
+    "zod": "^3.23.8"
+  },
+  "keywords": ["helmet", "security", "headers", "cross-domain", "middleware", "express"],
+  "license": "MIT"
+}
